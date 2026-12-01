@@ -173,7 +173,7 @@ Scope {
                         buttonIcon: "window"
                         buttonText: Translation.tr("Windows")
                         onClicked: {
-                            Session.hibernate();
+                            Session.windows();
                             sessionRoot.hide();
                         }
                         onFocusChanged: {

@@ -4,7 +4,7 @@ pkgrel=1
 pkgdesc="Dependencies for tanx quickshell"
 arch=('any')
 depends=(
-  'ttf-material-symbols-variable-git'
+  'ttf-material-symbols-variable'
   'translate-shell'
   'ddcutil'
   'cliphist'

@@ -1,0 +1,19 @@
+pkgbase = tanx-deps-quickshell
+	pkgdesc = Dependencies for tanx quickshell
+	pkgver = 1.0.0
+	pkgrel = 1
+	arch = any
+	depends = ttf-material-symbols-variable-git
+	depends = translate-shell
+	depends = ddcutil
+	depends = cliphist
+	depends = plasma-nm
+	depends = kitty
+	depends = btop
+	depends = bc
+	depends = libqalculate
+	depends = cava
+	depends = illogical-impulse-microtex-git
+	depends = playerctl
+
+pkgname = tanx-deps-quickshell
